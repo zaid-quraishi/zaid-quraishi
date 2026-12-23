@@ -1,6 +1,6 @@
 # Zaid Quraishi
 
-Full-stack engineer working in TypeScript, React, Node.js, Laravel and PostgreSQL. I run Smartmade Infotech, my own software studio, working directly with clients and building my own products.
+Full-stack engineer working in TypeScript, React, Node.js, Laravel and PostgreSQL. I’m lead engineer at Smartmade Infotech, a small software studio I run day to day, working directly with clients and building products.
 
 **Looking for:** a full-time remote role on a product team. Based in India (UTC+5:30).
 
@@ -17,7 +17,7 @@ Full-stack engineer working in TypeScript, React, Node.js, Laravel and PostgreSQ
 - [Scaled Model](https://scaledmodel.com): store for collectors of model cars. Laravel, Filament.
 - [Brahma Tejas](https://brahmatejas.com): store for hand-block printed textiles. Laravel, Filament, PostgreSQL.
 
-### My own products
+### Products I’ve built
 
 - [Restaurant Billing](https://billing.smartmade.site): point of sale and kitchen screens. Laravel, PostgreSQL.
 - [SalonOS](https://salonos.smartmade.site): salon booking, billing and staff payouts. Laravel, Livewire, PostgreSQL.
