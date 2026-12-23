@@ -6,6 +6,7 @@ Full-stack engineer working in TypeScript, React, Node.js, Laravel and PostgreSQ
 
 ### Code you can read
 
+- [restaurant-billing](https://github.com/zaid-quraishi/restaurant-billing): till, kitchen screen and online ordering, with tests for the moments two people change one bill at once. Laravel, PostgreSQL, React.
 - [open-voice-agent](https://github.com/zaid-quraishi/open-voice-agent): browser voice assistant with swappable language, speech-to-text and voice providers. Next.js, TypeScript.
 - [menu-import-go-expo](https://github.com/zaid-quraishi/menu-import-go-expo): turns photos of restaurant menus into editable drafts. Go, GraphQL, PostgreSQL, Expo.
 
@@ -22,4 +23,4 @@ Full-stack engineer working in TypeScript, React, Node.js, Laravel and PostgreSQ
 
 I use Claude Code and Cursor every day, and I'm responsible for the design, tests and review of what ships.
 
-[LinkedIn](https://www.linkedin.com/in/zaid-quraishi-6632a0284) · z41d.706@gmail.com
+[Portfolio](https://zaid-quraishi.github.io) · [LinkedIn](https://www.linkedin.com/in/zaid-quraishi-6632a0284) · z41d.706@gmail.com
