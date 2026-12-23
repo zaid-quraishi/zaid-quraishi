@@ -6,6 +6,7 @@ Full-stack engineer working in TypeScript, React, Node.js, Laravel and PostgreSQ
 
 ### Code you can read
 
+- [skein-messenger](https://github.com/zaid-quraishi/skein-messenger): realtime messenger for web and Android that keeps working offline. TypeScript, React, Kotlin, Laravel, PostgreSQL.
 - [restaurant-billing](https://github.com/zaid-quraishi/restaurant-billing): till, kitchen screen and online ordering, with tests for the moments two people change one bill at once. Laravel, PostgreSQL, React.
 - [open-voice-agent](https://github.com/zaid-quraishi/open-voice-agent): browser voice assistant with swappable language, speech-to-text and voice providers. Next.js, TypeScript.
 - [menu-import-go-expo](https://github.com/zaid-quraishi/menu-import-go-expo): turns photos of restaurant menus into editable drafts. Go, GraphQL, PostgreSQL, Expo.
